@@ -1,0 +1,14 @@
+streamlit
+pandas
+python-dotenv
+
+langchain
+langchain-community
+langchain-core
+langgraph
+
+langchain-openai
+openai
+
+sqlalchemy
+pymysql
