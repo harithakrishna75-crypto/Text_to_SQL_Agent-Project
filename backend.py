@@ -21,7 +21,7 @@ class AgentState(TypedDict):
     query_result: str
     final_answer: str
     error: str
-
+    sql_explanation: str
 
 # ---------- Agent Class ----------
 class TextToSQLAgent:
@@ -50,6 +50,7 @@ class TextToSQLAgent:
 
     def _generate_sql(self, state: AgentState):
         prompt = ChatPromptTemplate.from_template("""
+
 You are a MySQL expert. Based on the schema below, write a syntactically correct MySQL query to answer the user's question.
 
 Schema:
